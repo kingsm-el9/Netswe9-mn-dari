@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin - Ntswe9 Mn Dari</title><link rel="stylesheet" href="style.css"></head>
+<body><header><b>Admin - Ntswe9 Mn Dari</b><a href="index.html" style="color:#fff">شوف الموقع</a></header>
+<div style="max-width:800px;margin:auto;padding:16px">
+<div id="loginBox"><h2>دخول الأدمن</h2><input type="password" id="pass" placeholder="كلمة السر - أول مرة: admin123"><button onclick="login()">دخول</button></div>
+<div id="adminBox" style="display:none"><h2>🔑 تبديل كلمة السر</h2><input type="password" id="oldP" placeholder="القديمة"><input type="password" id="newP" placeholder="الجديدة"><button onclick="changePass()">حفظ الجديدة</button><hr><h2>💰 بدل الأثمنة</h2><div id="list"></div></div></div>
+<script src="app.js"></script>
+<script>
+let PASS=localStorage.getItem('ntswe9_pass')||'admin123';
+function login(){if(document.getElementById('pass').value===PASS){document.getElementById('loginBox').style.display='none';document.getElementById('adminBox').style.display='block';let h='';PRODUCTS.forEach(p=>{let s=localStorage.getItem('price-'+p.id);let pr=s!==null?s:p.price;h+=`<div class="card" style="padding:12px;margin:6px"><b>${p.name.ar} / ${p.name.fr}</b><br><input type="number" id="price-${p.id}" value="${pr}"> DH <button onclick="saveP('${p.id}')">حفظ</button></div>`;});document.getElementById('list').innerHTML=h;}else alert('كلمة السر غالطة');}
+function saveP(id){localStorage.setItem('price-'+id,document.getElementById('price-'+id).value);alert('تبدل الثمن ✅');}
+function changePass(){let o=document.getElementById('oldP').value,n=document.getElementById('newP').value;if(o!==PASS){alert('القديمة غالطة');return;}if(n.length<6){alert('دير 6 حروف على الأقل');return;}localStorage.setItem('ntswe9_pass',n);PASS=n;alert('تبدلات كلمة السر ✅');}
+</script></body></html>
