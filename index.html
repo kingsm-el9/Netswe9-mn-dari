@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ntswe9 Mn Dari - تسوق من داري</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><b>🏠 Ntswe9 Mn Dari</b><div>
+<button onclick="setLang('ar')">عربية</button><button onclick="setLang('fr')">FR</button><button onclick="setLang('en')">EN</button>
+<button onclick="location.href='admin.html'">Admin 🔑</button></div></header>
+<div id="door">
+<div class="hero">
+<div style="font-size:80px">🏠</div>
+<h1 id="welcome">مرحبا بيك في دارك</h1>
+<p>صالون • بيت الجلوس • بيت النعاس • مطبخ • سهرات • ديسكوتيك • ألعاب</p>
+<button class="big" onclick="enter()" id="enterBtn">🚪 ادخل للدار - Entrez</button>
+</div></div>
+<div id="house" style="display:none">
+<nav>
+<button onclick="showRoom('salon')">🛋️ الصالون</button>
+<button onclick="showRoom('sejour')">🪑 بيت الجلوس</button>
+<button onclick="showRoom('chambre')">🛏️ بيت النعاس</button>
+<button onclick="showRoom('cuisine')">🍳 المطبخ</button>
+<button onclick="showRoom('soiree')">💃 السهرات</button>
+<button onclick="showRoom('discotheque')">🎧 ديسكوتيك</button>
+<button onclick="showRoom('gaming')">🎮 الألعاب</button>
+</nav>
+<div id="products" class="grid"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
