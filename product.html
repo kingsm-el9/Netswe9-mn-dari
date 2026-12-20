@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Produit - Ntswe9 Mn Dari</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a href="index.html" style="color:#fff;text-decoration:none">🏠 رجع للدار</a><div><button onclick="setLang('ar')">عربية</button><button onclick="setLang('fr')">FR</button><button onclick="setLang('en')">EN</button></div></header>
+<div id="detail" style="max-width:800px;margin:auto;padding:16px"></div>
+<script src="app.js"></script>
+<script>
+let id=new URLSearchParams(location.search).get('id')||'pantalon-01';
+let p=PRODUCTS.find(x=>x.id===id)||PRODUCTS[2];
+let saved=localStorage.getItem('price-'+p.id);let price=saved!==null?saved:p.price;
+let pt=price==0?'الثمن عند الطلب / Prix sur demande':price+' DH';
+document.getElementById('detail').innerHTML=`<div class="card"><div class="visual ${p.cls}" style="height:280px;font-size:120px" id="img3d">${p.emoji}</div><div class="info"><h1>${p.name[lang]}</h1><p>${p.spec[lang]}</p><div class="price" style="font-size:26px">${pt}</div><p>↔️ سحب بصباعك باش تدور المنتوج 360°</p><button onclick="order('${p.name[lang]}','${price}')" style="width:100%;font-size:18px;padding:15px">📱 أطلب الآن - 0618802583</button><button onclick="location.href='index
