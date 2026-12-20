@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{font-family:Arial;background:#f5efe6;margin:0;color:#222}
+header{background:#1a1a1a;color:#fff;padding:14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+button{background:#c9a227;border:0;padding:10px 14px;border-radius:10px;font-weight:bold;cursor:pointer;margin:3px}
+button:hover{background:#e6c33a}
+.hero{background:linear-gradient(135deg,#1a1a1a,#3a2a00);color:#fff;text-align:center;padding:50px 15px;border-radius:0 0 25px 25px}
+.big{font-size:20px;padding:16px 30px;background:#fff;color:#1a1a1a}
+nav{text-align:center;padding:12px;background:#fff;position:sticky;top:55px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:16px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+.card .visual{height:180px;display:flex;align-items:center;justify-content:center;font-size:80px}
+.v-salon{background:linear-gradient(135deg,#0f5132,#198754)}
+.v-sejour{background:linear-gradient(135deg,#8b5e3c,#d4a373)}
+.v-chambre{background:linear-gradient(135deg,#6f42c1,#d0a2f7)}
+.v-cuisine{background:linear-gradient(135deg,#fd7e14,#ffc107)}
+.v-soiree{background:linear-gradient(135deg,#d63384,#ff8fab)}
+.v-disco{background:linear-gradient(135deg,#4a00e0,#8e2de2)}
+.v-gaming{background:linear-gradient(135deg,#0d6efd,#00d4ff)}
+.info{padding:14px}
+.price{font-size:20px;font-weight:bold;color:#b7791f}
+input{padding:11px;width:92%;margin:6px;border-radius:10px;border:1px solid #ccc}
